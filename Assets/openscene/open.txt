@@ -1,0 +1,15 @@
+using UnityEngine.SceneManagement;
+
+public class OpenButtonScript : MonoBehaviour
+{
+
+    public void StartButton() {
+        UnityEngine.SceneManagement.SceneManager.LoadScene("CharacterSelect");
+        Debug.Log("Start is pressed");
+    }
+
+    public void QuitButton() {
+        Application.Quit(0);
+        Debug.Log("Quit is pressed");
+    }
+}
